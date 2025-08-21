@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>TREASURE Live in Tokyo — Pendaftaran Tiket</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <div class="brand">
+        <span class="logo">★</span>
+        <h1>TREASURE Live — Tokyo</h1>
+      </div>
+      <nav class="menu">
+        <a href="#hero">Beranda</a>
+        <a href="#tickets">Daftar Tiket</a>
+        <a href="#ulasan">Ulasan</a>
+        <button id="audioToggle" class="btn ghost">♫ Backsound</button>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="slides">
+      <div class="slide"><img src="assets/slide1.svg" alt="Treasure Stage 1"/></div>
+      <div class="slide"><img src="assets/slide2.svg" alt="Treasure Stage 2"/></div>
+      <div class="slide"><img src="assets/slide3.svg" alt="Treasure Crowd"/></div>
+    </div>
+    <div class="hero-caption">
+      <h2>TREASURE Live Concert — Tokyo</h2>
+      <p>Tanggal: 12 November 2025 • Lokasi: Budokan, Tokyo</p>
+      <a href="#tickets" class="btn primary">Daftar Sekarang</a>
+    </div>
+    <div class="controls">
+      <button id="prev" class="control">‹</button>
+      <button id="next" class="control">›</button>
+    </div>
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <main class="container">
+    <section id="tickets" class="tickets">
+      <h2>Form Pendaftaran Tiket</h2>
+      <form id="ticketForm" class="form">
+        <label>Nama Lengkap
+          <input type="text" name="name" required placeholder="Nama sesuai identitas"/>
+        </label>
+        <label>Email
+          <input type="email" name="email" required placeholder="email@contoh.com"/>
+        </label>
+        <label>Jumlah Tiket
+          <select name="qty" required>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+          </select>
+        </label>
+        <label>Kategori
+          <select name="category" required>
+            <option value="Standard">Standard</option>
+            <option value="VIP">VIP</option>
+            <option value="Fanclub">Fanclub</option>
+          </select>
+        </label>
+        <label>Alamat Pengiriman (Tokyo)
+          <input type="text" name="address" placeholder="Contoh: 1-1 Chiyoda, Tokyo" required/>
+        </label>
+        <button type="submit" class="btn primary">Kirim Pendaftaran</button>
+      </form>
+      <p class="note">Alamat venue: Nippon Budokan, 1-1 Kitanomarukoen, Chiyoda, Tokyo.</p>
+    </section>
+
+    <section id="ulasan" class="ulasan">
+      <h2>Ulasan Penggemar</h2>
+      <div id="reviews" class="reviews"></div>
+      <form id="reviewForm" class="form review-form">
+        <label>Nama
+          <input type="text" name="rname" required/>
+        </label>
+        <label>Rating
+          <select name="rrating" required>
+            <option value="5">★★★★★</option>
+            <option value="4">★★★★☆</option>
+            <option value="3">★★★☆☆</option>
+          </select>
+        </label>
+        <label>Ulasan
+          <textarea name="rcomment" rows="3" required></textarea>
+        </label>
+        <button class="btn">Kirim Ulasan</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> YG ENTERTAINMENT — TREASURE Live in Tokyo. Alamat kantor: Tokyo, Japan.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" aria-hidden="true"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
